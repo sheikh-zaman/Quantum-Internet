@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Outer quantum field -->
+  <circle cx="50" cy="50" r="45" fill="none" stroke="#00B4D8" stroke-width="1" opacity="0.3"/>
+  
+  <!-- Entangled particles -->
+  <circle cx="30" cy="50" r="8" fill="#00B4D8">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="70" cy="50" r="8" fill="#00B4D8">
+    <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Quantum entanglement paths -->
+  <path d="M 38 50 Q 50 30 62 50" stroke="#7B2CBF" stroke-width="2" fill="none" opacity="0.6">
+    <animate attributeName="opacity" values="0.3;0.8;0.3" dur="1.5s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 38 50 Q 50 70 62 50" stroke="#7B2CBF" stroke-width="2" fill="none" opacity="0.6">
+    <animate attributeName="opacity" values="0.8;0.3;0.8" dur="1.5s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Security nodes -->
+  <circle cx="50" cy="30" r="6" fill="#00CC66">
+    <animate attributeName="r" values="5;7;5" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="50" cy="70" r="6" fill="#00CC66">
+    <animate attributeName="r" values="7;5;7" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Quantum field lines -->
+  <path d="M 20 50 Q 50 20 80 50" stroke="#00B4D8" stroke-width="1" fill="none" opacity="0.2" stroke-dasharray="2,2">
+    <animate attributeName="stroke-dashoffset" values="0;10" dur="3s" repeatCount="indefinite"/>
+  </path>
+</svg>
+
